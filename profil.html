@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet Memory - Profil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+
+        <h1>ENI-<strong>MEMORY</strong>-Profil</h1>
+
+        <div class="navbar">
+            <a href="accueil.html">Accueil</a>
+            <a href="inscrire.html">S'inscrire</a>
+            <a href="seconnecter.html">Se connecter</a>
+            <a href="Profil.html">Profil</a>
+            <a href="Jouer.html">Jouer</a>
+        </div>
+
+        <h2 class="profil_h2">Mon profil</h2>
+
+        <!-- ===== PROFIL DU JOUEUR ===== -->
+       
+        <fieldset class="field_profil">
+            <legend>Mes informations</legend>
+
+            <p>Pseudo : <strong id="profil-pseudo"></strong></p>
+            <p>Plateau préféré : <strong id="profil-plateau"></strong></p>
+            <p>Dimension préférée : <strong id="profil-dimension"></strong></p>
+
+            
+            <p id="message-profil"></p>
+        </fieldset>
+
+        <!-- ===== MES DERNIÈRES PARTIES ET MON MEILLEUR SCORE ===== -->
+       
+        <fieldset class="field_profil">
+            <legend>Mes dernières parties</legend>
+
+            <p>Meilleur score : <strong id="profil-meilleur"></strong></p>
+            <ol id="liste-parties"></ol>
+            <p id="aucune-partie">Aucune partie jouée pour l'instant.</p>
+        </fieldset>
+
+        <button id="bouton-deconnexion" type="button" class="submit_profil">Se déconnecter</button>
+
+    </main>
+
+    <script src="profil.js"></script>
+</body>
+</html>

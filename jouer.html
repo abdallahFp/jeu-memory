@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet Memory - Jouer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+
+        <h1>ENI-<strong>MEMORY</strong>-Jouer</h1>
+
+        <!-- ===== BARRE DE NAVIGATION===== -->
+        <div class="navbar">
+            <a href="accueil.html">Accueil</a>
+            <a href="inscrire.html">S'inscrire</a>
+            <a href="seconnecter.html">Se connecter</a>
+            <a href="Profil.html">Profil</a>
+            <a href="Jouer.html">Jouer</a>
+        </div>
+
+        <section id="jeu">
+
+            <!-- ----- Réglages de la partie ----- -->
+           
+            <div class="reglages">
+                <label for="choix-plateau">Plateau :</label>
+                <select id="choix-plateau">
+                    <option value="legumes">Légumes</option>
+                    <option value="animaux">Animaux</option>
+                    <option value="lettres">Lettres du Scrabble</option>
+                </select>
+
+                <label for="choix-dimension">Dimension :</label>
+                <select id="choix-dimension">
+                    <!-- value = nombre de paires. 6 paires = 12 cartes, 8 = 16, 10 = 20 -->
+                    <option value="6">12 cartes (4 x 3)</option>
+                    <option value="8">16 cartes (4 x 4)</option>
+                    <option value="10">20 cartes (5 x 4)</option>
+                </select>
+            </div>
+
+            <!-- ----- Compteur et message ----- -->
+            <p>Coups : <span id="coups">0</span></p>
+
+            <!--  ici le message de victoire (textContent), le vider quand on rejoue. -->
+            <p id="message"></p>
+
+            <!-- ----- Le plateau ----- -->
+            <
+            <div id="plateau_animaux"></div>
+
+            <button id="bouton-rejouer" type="button">Rejouer</button>
+
+        </section>
+
+        <!-- ===== MEILLEURS SCORES (10 maximum) ===== -->
+        <section id="scores">
+            <h2>Les 10 meilleurs scores</h2>
+
+          
+            <ol id="liste-scores"></ol>
+
+            <p id="aucun-score">Aucun score pour l'instant. Termine une partie pour apparaître ici !</p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
