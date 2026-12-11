@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet Memory - Inscription</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+
+        <h1>ENI-<strong>MEMORY</strong>-Inscription</h1>
+
+        <div class="navbar">
+            <a href="accueil.html">Accueil</a>
+            <a href="inscrire.html">S'inscrire</a>
+            <a href="seconnecter.html">Se connecter</a>
+            <a href="Profil.html">Profil</a>
+            <a href="Jouer.html">Jouer</a>
+        </div>
+
+        <!-- ===== FORMULAIRE D'INSCRIPTION ===== -->
+        
+        <section class="inscrire">
+            <form id="formulaire-inscription">
+                <fieldset>
+                    <legend>Créer mon profil de joueur</legend>
+
+                    <div>
+                        <label for="pseudo">Pseudo</label><br>
+                        <input type="text" id="pseudo" name="pseudo" required>
+                    </div>
+
+                    <div>
+                        <label for="pref-plateau">Plateau préféré</label><br>
+                        <select id="pref-plateau" name="plateau">
+                            <option value="legumes">Légumes</option>
+                            <option value="animaux">Animaux</option>
+                            <option value="lettres">Lettres du Scrabble</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="pref-dimension">Dimension préférée</label><br>
+                        <select id="pref-dimension" name="dimension">
+                            <option value="6">12 cartes</option>
+                            <option value="8">16 cartes</option>
+                            <option value="10">20 cartes</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn">S'inscrire</button>
+                    <button type="reset" class="btn">Effacer</button>
+
+                    <p id="message-inscription"></p>
+                </fieldset>
+            </form>
+        </section>
+
+    </main>
+
+
+</body>
+</html>
